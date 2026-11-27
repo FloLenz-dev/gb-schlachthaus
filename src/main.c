@@ -663,6 +663,7 @@ static void title(void) {
     SCY_REG = 0; SCX_REG = 0;
     cls();
     print(4, 1, "SCHLACHTHAUS");
+    print(1, 17, "(C) 2026 FLO LENZ");
     draw_face(5, 4, 0);
     BGP_REG = 0xE4;
     DISPLAY_ON;
