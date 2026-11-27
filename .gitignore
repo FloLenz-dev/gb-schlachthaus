@@ -1,0 +1,10 @@
+# Build-Ausgaben
+build/
+*.gb
+*.gbc
+*.sav
+*.o
+
+# Python
+__pycache__/
+.venv/
